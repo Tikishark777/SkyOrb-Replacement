@@ -6,7 +6,7 @@
 
 **[Install SkyOrb Community Edition — free browser installer and illustrated build guide](https://tikishark777.github.io/SkyOrb-Replacement/)**
 
-[Source code](https://github.com/Tikishark777/SkyOrb-Replacement) · [Original SkyOrb](https://gulfcoastmaker.github.io/SkyOrb/) · [Printable enclosure by TopherPrints](https://makerworld.com/en/models/2959706-aviation-desk-clock-project-skyorb#profileId-3317442)
+[Source code](https://github.com/Tikishark777/SkyOrb-Replacement) · [Original SkyOrb](https://gulfcoastmaker.github.io/SkyOrb/)
 
 > **Release status:** SkyOrb Community Edition's radar, Wi-Fi setup, aircraft views, screen rotation and international clock have been installed and tested on real dual-GC9A01 ESP32 hardware. Hardware and network environments can vary. This is a hobby information display, **not an aviation navigation or safety instrument**.
 
@@ -44,7 +44,7 @@ No aircraft in range? Spotlight and Summary indicate that instead of inventing d
 | 30-pin ESP32 screw-terminal breakout | Optional | Makes wiring easier |
 | Hookup wires | As needed | For both screens |
 | USB **data** cable | 1 | Required for USB flashing, not just charging |
-| Printed case | Optional | [TopherPrints' SkyOrb enclosure on MakerWorld](https://makerworld.com/en/models/2959706-aviation-desk-clock-project-skyorb#profileId-3317442) |
+| TikiShark clock case | Optional | My own design, coming to MakerWorld. It needs the breakout board |
 
 ### Wiring — original SkyOrb pinout, unchanged
 
@@ -61,6 +61,14 @@ Both displays share **SCL/CLK → GPIO 18** and **SDA/MOSI → GPIO 23**. The re
 | CS | GPIO 16 | GPIO 5 |
 
 **Important:** These are the original-style seven-pin GC9A01 modules. Use their specified **3.3 V** supply, verify your module's labels and electrical requirements, and do not change the pins simply to install this software. The phone dashboard also has an optional screen-swap setting for clock/radar roles.
+
+## The case (optional)
+
+The software runs on the bare boards, so any housing will do. I designed the TikiShark clock case to hold them: one body with swappable faceplates, including a Radar plate. The plates come thin or thick, in one color or three, so pick whichever you like. It will be on MakerWorld.
+
+![The TikiShark clock case with the Radar faceplate (render)](case.png)
+
+The case needs the 30-pin screw-terminal breakout board, because its rails hold that board.
 
 ## Installation — no coding required
 
@@ -147,9 +155,9 @@ The GitHub Pages site, README and manifest version are **documentation/metadata*
 
 **Original SkyOrb concept, original firmware and dual-display GPIO arrangement:** [GulfCoastMaker](https://github.com/GulfCoastMaker/SkyOrb), whose [original SkyOrb installation page](https://gulfcoastmaker.github.io/SkyOrb/) remains available as a reference. The original code is MIT-licensed; preserve applicable attribution for any reused code.
 
-**Printed SkyOrb enclosure/model on MakerWorld:** [TopherPrints (@Topherprints_45)](https://makerworld.com/en/@Topherprints_45), publisher of [Aviation Desk Clock — Project SkyOrb](https://makerworld.com/en/models/2959706-aviation-desk-clock-project-skyorb#profileId-3317442). The printed design has its **own license**, separate from this software's MIT license.
+**TikiShark clock case:** designed by **John Christensen**.
 
-**SkyOrb Community Edition — independent replacement firmware, integration, hardware testing and maintenance:** **John Christensen** ([@Tikishark777](https://github.com/Tikishark777)). The project was rebuilt after the original **airplanes.live** connection proved unreliable for this hardware/software combination. This does not mean that airplanes.live has shut down globally. The Community Edition is unofficial and is not endorsed by GulfCoastMaker or TopherPrints.
+**SkyOrb Community Edition — independent replacement firmware, integration, hardware testing and maintenance:** **John Christensen** ([@Tikishark777](https://github.com/Tikishark777)). The project was rebuilt after the original **airplanes.live** connection proved unreliable for this hardware/software combination. This does not mean that airplanes.live has shut down globally. The Community Edition is unofficial and is not endorsed by GulfCoastMaker.
 
 **Data and services:** [ADSB.lol](https://adsb.lol/), [ADSB.fi](https://adsb.fi/), [OurAirports](https://ourairports.com/data/), [Aviation Weather Center](https://aviationweather.gov/data/api/) (METARs), [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) and Nominatim (address search), [Open-Meteo](https://open-meteo.com/) (time-zone information), [ESP Web Tools](https://esphome.github.io/esp-web-tools/) (USB installer), and [GitHub](https://github.com/) (repository, builds and Pages hosting). Radar-rendering research also referenced [DeskRadar](https://github.com/arvis91/deskradar) and [ESP32-Plane-Radar](https://github.com/MatixYo/ESP32-Plane-Radar). Honor each provider's terms and software licenses.
 
