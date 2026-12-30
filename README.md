@@ -44,7 +44,7 @@ No aircraft in range? Spotlight and Summary indicate that instead of inventing d
 | 30-pin ESP32 screw-terminal breakout | Optional | Makes wiring easier |
 | Hookup wires | As needed | For both screens |
 | USB **data** cable | 1 | Required for USB flashing, not just charging |
-| TikiShark clock case | Optional | My own design, coming to MakerWorld. It needs the breakout board |
+| TikiShark clock case | Optional | My own design, [free on MakerWorld](https://makerworld.com/en/models/3955491-esp32-dual-display-desk-clock-swappable-faceplate). It needs the breakout board |
 
 ### Wiring — original SkyOrb pinout, unchanged
 
@@ -64,7 +64,7 @@ Both displays share **SCL/CLK → GPIO 18** and **SDA/MOSI → GPIO 23**. The re
 
 ## The case (optional)
 
-The software runs on the bare boards, so any housing will do. I designed the TikiShark clock case to hold them: one body with swappable faceplates, including a Radar plate. The plates come thin or thick, in one color or three, so pick whichever you like. It will be on MakerWorld.
+The software runs on the bare boards, so any housing will do. I designed the TikiShark clock case to hold them: one body with swappable faceplates, including a Radar plate. The plates come thin or thick, in one color or three, so pick whichever you like. [Get the case free on MakerWorld](https://makerworld.com/en/models/3955491-esp32-dual-display-desk-clock-swappable-faceplate).
 
 ![The TikiShark clock case with the Radar faceplate (render)](case.png)
 
@@ -150,6 +150,10 @@ The GitHub Pages site, README and manifest version are **documentation/metadata*
 - Preserved the original animated radar as the default; no display, GPIO, clock or Wi-Fi wiring changes.
 - Retained v3.5 international clock, v3.4 sweep controls, offline airport discovery and phone dashboard.
 - Tested the new aviation screens on the physical dual-display ESP32 build.
+
+## More TikiShark clocks
+
+See [github.com/Tikishark777](https://github.com/Tikishark777) for my clocks, with many more to come.
 
 ## Origins and credits
 
